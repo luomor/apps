@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-luomor-theme="apps">
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/luomor-subpages.css">
+    <link rel="stylesheet" href="math.css">
     <meta charset="UTF-8">
     <title>烙馍网 - 数学可视化</title>
     <meta name="description" content="数学曲线和函数可视化集合，包括心形曲线、正弦函数和各种数学曲线" />
@@ -76,16 +79,23 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
         })();
     </script>
 </head>
-<body>
-    <h1>数学可视化</h1>
-    <ul>
-        <li><a href="heart.html">心形动画</a></li>
-        <li><a href="sin.html">sin函数可视化</a></li>
-        <li><a href="curve-a.html">数学曲线A</a></li>
-        <li><a href="curve-b.html">数学曲线B</a></li>
-        <li><a href="curve-c.html">数学曲线C</a></li>
-        <li><a href="curve-d.html">数学曲线D</a></li>
-        <li><a href="curve-e.html">数学曲线E</a></li>
-    </ul>
+<body class="math-body math-body--catalog">
+    <main class="math-page">
+        <header class="math-intro">
+            <h1>数学可视化</h1>
+            <p>用 Canvas 绘制心形、正弦函数与数学曲线。选择一个页面，观察公式如何变成图形。</p>
+        </header>
+        <nav aria-label="数学可视化目录">
+            <ul class="math-catalog-list">
+                <li><a href="heart.html"><strong>心形动画</strong><span>逐点绘制心形曲线，循环播放</span></a></li>
+                <li><a href="sin.html"><strong>sin 函数可视化</strong><span>观察正弦函数的周期性变化</span></a></li>
+                <li><a href="curve-a.html"><strong>数学曲线 A</strong><span>多组余弦与正弦叠加的轨迹</span></a></li>
+                <li><a href="curve-b.html"><strong>数学曲线 B</strong><span>不同参数组合形成的几何图案</span></a></li>
+                <li><a href="curve-c.html"><strong>数学曲线 C</strong><span>三角函数构成的循环曲线</span></a></li>
+                <li><a href="curve-d.html"><strong>数学曲线 D</strong><span>以固定坐标绘制的参数曲线</span></a></li>
+                <li><a href="curve-e.html"><strong>数学曲线 E</strong><span>探索比例参数与曲线形态</span></a></li>
+            </ul>
+        </nav>
+    </main>
 </body>
 </html>

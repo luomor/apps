@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="">
+<html lang="zh-CN">
 
 <head>
   <title>七夕快乐 - 烙馍网</title>
@@ -86,6 +86,10 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
 </head>
 
 <body>
+  <header class="qixi-intro">
+    <h1>七夕快乐</h1>
+    <p>轻点画面，让心意慢慢展开</p>
+  </header>
   <div class="container">
     <div class="content">
       <canvas id="universe"></canvas>
@@ -212,14 +216,14 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
     <div id="div_btn_container">
       <div id="div_btn_inner">
         <div class="div_music_tips"></div>
-        <div class="div_btn" id="div_music">
+        <button type="button" class="div_btn" id="div_music" aria-label="播放或暂停音乐">
           <!-- 音乐按钮部分 -->
-          <img id="img_music" src="./images/music_note_big.png">
+          <img id="img_music" src="./images/music_note_big.png" alt="" aria-hidden="true">
           <!-- 您的浏览器不支持播放音乐 -->
           <audio id="audio_music" autoplay="autoplay" loop="loop">
             <source src="./audio/五月天 - 知足.mp3" type="audio/mpeg"/>
           </audio>
-        </div>
+        </button>
       </div>
     </div>
   </div>

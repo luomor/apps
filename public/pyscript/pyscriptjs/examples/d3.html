@@ -1,9 +1,10 @@
-<html>
+<html data-luomor-theme="apps">
   <head>
     <title>d3: JavaScript & PyScript visualizations side-by-side</title>
     <meta charset="utf-8">
 
     <link rel="stylesheet" href="../build/pyscript.css" />
+    <link rel="stylesheet" href="luomor-examples.css" />
     <script defer src="../build/pyscript.js"></script>
 
     <style>
@@ -25,11 +26,11 @@
     </style>
 
     </head>
-    <body>
+    <body class="luomor-demo">
       <b>
         Based on <i><a href="https://observablehq.com/@d3/learn-d3-shapes?collection=@d3/learn-d3>">Learn D3: Shapes</a></i> tutorial.
       </b>
-      <div style="display: flex; flex-direction: row">
+      <div class="demo-comparison" style="display: flex; flex-direction: row">
         <div>
           <div style="text-align: center">JavaScript version</div>
           <div id="js" style="width: 400px; height: 400px">

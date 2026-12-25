@@ -1,6 +1,7 @@
-<html>
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>烙馍网 - 缘计时器</title>
     <meta name="description" content="缘计时器 - 记录你们相识相知的每一天">
     <meta name="keywords" content="烙馍网,缘计时器,恋爱计时,纪念日">
@@ -80,24 +81,103 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
     <link rel="stylesheet" href="./static/TimeCircles.css" />
     <link rel="icon" href="./favicon.ico">
     <style>
+        :root {
+            --primary: #0f766e;
+            --canvas: #f3f7f6;
+            --ink: #193632;
+            --muted: #607672;
+            --border: #dce8e4;
+            --focus: #f2c94c;
+            --font: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
+            min-height: 100vh;
+            min-height: 100svh;
+            margin: 0;
+            padding: 32px 16px;
+            display: grid;
+            place-items: center;
+            color: var(--ink);
+            background: var(--canvas);
+            font-family: var(--font);
             -webkit-font-smoothing: antialiased;
-            font-family: Helvetica Neue, Helvetica, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif;
-            background-color: #fffceb;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--focus);
+            outline-offset: 3px;
         }
 
         .container {
-            width: 800px;
-            height: 340px;
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            margin-left: -400px;
-            margin-top: -170px;
+            position: relative;
+            left: auto;
+            top: auto;
+            width: min(800px, 100%);
+            height: auto;
+            margin: 0;
+            padding: clamp(28px, 5vw, 44px) clamp(16px, 4vw, 36px) 32px;
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            background: #fff;
+            box-shadow: 0 16px 44px rgba(25, 54, 50, 0.1);
+            text-align: center;
         }
 
         h2 {
-            text-align: center;
+            margin: 0;
+            color: var(--ink);
+            font-size: clamp(25px, 5vw, 34px);
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .timer-intro {
+            margin: 12px 0 28px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        #DateCountdown {
+            width: 100%;
+            height: clamp(140px, 25vw, 200px);
+        }
+
+        .time_circles canvas {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .time_circles > div > h4,
+        .time_circles > div > span {
+            font-family: var(--font);
+        }
+
+        .time_circles > div > h4 {
+            color: var(--muted);
+            font-weight: 500;
+            text-transform: none;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 16px;
+            }
+
+            .container {
+                border-radius: 20px;
+            }
+
+            .timer-intro {
+                margin-bottom: 20px;
+            }
         }
     </style>
 </head>
@@ -105,12 +185,21 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
 <body>
     <div class="container">
         <div class="content">
-            <h2>与Yuan认识了</h2><!--缘-->
-            <div id="DateCountdown" data-date="2022-11-08 11:32:00"></div>
+            <h2>与 Yuan 认识了</h2><!--缘-->
+            <p class="timer-intro">在一起的每一天，都值得被记住。</p>
+            <div id="DateCountdown" data-date="2022-11-08 11:32:00" role="timer" aria-label="相识计时" aria-live="off"></div>
         </div>
     </div>
     <script>
-        $("#DateCountdown").TimeCircles();
+        $("#DateCountdown").TimeCircles({
+            circle_bg_color: "#dce8e4",
+            time: {
+                Days: { text: "天", color: "#0f766e" },
+                Hours: { text: "小时", color: "#0f766e" },
+                Minutes: { text: "分钟", color: "#0f766e" },
+                Seconds: { text: "秒", color: "#0f766e" }
+            }
+        });
     </script>
 </body>
 

@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN" data-luomor-theme="apps">
 	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="../assets/luomor-subpages.css">
+		<link rel="stylesheet" href="math.css">
 		<title>烙馍网 - 心形动画</title>
 		<meta name="description" content="心形曲线动画可视化，基于数学公式绘制" />
 		<meta name="keywords" content="心形,数学,曲线,烙馍网,动画" />
@@ -75,8 +78,16 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
 		</script>
 		<meta charset="utf-8">
 	</head>
-	<body>
-		<canvas id="canvas" width="600" height="400"></canvas>
+	<body class="math-body">
+		<main class="math-page">
+			<nav class="math-nav" aria-label="页面导航">
+				<a class="math-back luomor-button luomor-button--secondary" href="index.html">返回数学可视化</a>
+				<h1>心形动画</h1>
+			</nav>
+			<section class="math-canvas-card luomor-card" aria-label="心形曲线动画绘图区">
+				<canvas id="canvas" width="600" height="400" role="img" aria-label="动态绘制的心形曲线">您的浏览器不支持 Canvas。</canvas>
+			</section>
+		</main>
 		<script type="text/javascript">
 			//http://mathworld.wolfram.com/HeartCurve.html
 			var canvas = document.getElementById("canvas");

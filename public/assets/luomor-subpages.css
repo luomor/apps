@@ -1,0 +1,133 @@
+/* LUOMOR subpage design tokens. Keep game geometry and positioning in each project. */
+:root {
+  --lm-font: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --lm-accent: #f2c94c;
+  --lm-focus: #f2c94c;
+}
+
+html[data-luomor-theme='games'] {
+  --lm-primary: #6750c9;
+  --lm-primary-hover: #533bab;
+  --lm-canvas: #f7f5fb;
+  --lm-surface: #ffffff;
+  --lm-ink: #29243f;
+  --lm-muted: #6d6880;
+  --lm-border: #e5e1ed;
+  --lm-shadow: rgba(49, 39, 78, 0.1);
+}
+
+html[data-luomor-theme='apps'] {
+  --lm-primary: #0f766e;
+  --lm-primary-hover: #115e59;
+  --lm-canvas: #f3f7f6;
+  --lm-surface: #ffffff;
+  --lm-ink: #193632;
+  --lm-muted: #607672;
+  --lm-border: #dce8e4;
+  --lm-shadow: rgba(25, 54, 50, 0.1);
+}
+
+body {
+  font-family: var(--lm-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lm-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--lm-ink);
+  background: var(--lm-accent);
+}
+
+.luomor-page {
+  min-height: 100vh;
+  color: var(--lm-ink);
+  background: var(--lm-canvas);
+}
+
+.luomor-card {
+  border: 1px solid var(--lm-border);
+  border-radius: 16px;
+  background: var(--lm-surface);
+  box-shadow: 0 12px 32px var(--lm-shadow);
+}
+
+.luomor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid var(--lm-primary);
+  border-radius: 11px;
+  color: #fff;
+  background: var(--lm-primary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.luomor-button:hover {
+  border-color: var(--lm-primary-hover);
+  background: var(--lm-primary-hover);
+}
+
+.luomor-button--secondary {
+  color: var(--lm-primary);
+  background: var(--lm-surface);
+}
+
+.luomor-button--secondary:hover {
+  color: var(--lm-primary-hover);
+  background: var(--lm-surface);
+  box-shadow: 0 8px 24px var(--lm-shadow);
+}
+
+.luomor-input {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--lm-border);
+  border-radius: 10px;
+  color: var(--lm-ink);
+  background: var(--lm-surface);
+}
+
+.luomor-input:focus {
+  border-color: var(--lm-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

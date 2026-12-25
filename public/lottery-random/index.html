@@ -1,23 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
 		<style>
-			span {
-				font-size: 20px;
+			:root {
+				--primary: #0f766e;
+				--primary-hover: #115e59;
+				--canvas: #f3f7f6;
+				--ink: #193632;
+				--muted: #607672;
+				--border: #dce8e4;
+				--focus: #f2c94c;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				color: var(--ink);
+				background: var(--canvas);
+				font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+
+			button {
+				font-family: inherit;
+				touch-action: manipulation;
+			}
+
+			:focus-visible {
+				outline: 3px solid var(--focus);
+				outline-offset: 4px;
+			}
+
+			.lottery-page {
+				min-height: 100vh;
+				min-height: 100svh;
+				display: grid;
+				place-items: center;
+				padding: 32px 16px;
+			}
+
+			.lottery-card {
+				width: min(100%, 520px);
+				padding: clamp(28px, 6vw, 48px);
+				border: 1px solid var(--border);
+				border-radius: 24px;
+				background: #fff;
+				box-shadow: 0 16px 44px rgba(25, 54, 50, 0.1);
+				text-align: center;
+			}
+
+			.brand {
+				margin: 0 0 14px;
+				color: var(--primary);
+				font-size: 14px;
+				font-weight: 600;
+			}
+
+			h1 {
+				margin: 0;
+				font-size: clamp(26px, 6vw, 34px);
+				line-height: 1.35;
+			}
+
+			.intro {
+				margin: 12px 0 28px;
+				color: var(--muted);
+				font-size: 15px;
+				line-height: 1.7;
+			}
+
+			.result {
+				padding: 24px 16px;
+				border: 1px solid var(--border);
+				border-radius: 16px;
+				background: var(--canvas);
+			}
+
+			.result-output {
+				min-height: 68px;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				gap: 8px;
+			}
+
+			.result-output span {
+				min-height: 32px;
+				font-size: clamp(20px, 5vw, 27px);
+				font-weight: 700;
+				line-height: 1.25;
+				letter-spacing: 0.12em;
 			}
 
 			.red {
-				color: red;
+				color: #c53d3d;
 			}
 
 			.blue {
-				color: blue;
+				color: #1f64a8;
 			}
 
-			h3 {
-				color: pink;
+			.result-hint,
+			.note {
+				color: var(--muted);
+				font-size: 13px;
+				line-height: 1.6;
+			}
+
+			.result-hint {
+				margin: 12px 0 0;
+			}
+
+			button {
+				width: 100%;
+				min-height: 50px;
+				margin-top: 20px;
+				padding: 0 20px;
+				border: 1px solid var(--primary);
+				border-radius: 12px;
+				color: #fff;
+				background: var(--primary);
+				font-size: 16px;
+				font-weight: 700;
+				cursor: pointer;
+				transition: background-color 0.18s ease, box-shadow 0.18s ease;
+			}
+
+			button:hover {
+				background: var(--primary-hover);
+				box-shadow: 0 8px 20px rgba(25, 54, 50, 0.12);
+			}
+
+			.note {
+				margin: 18px 0 0;
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				button {
+					transition: none;
+				}
 			}
 		</style>
 		<title>烙馍网 - 双色球随机选号</title>
@@ -108,12 +235,22 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
 		</script>
 	</head>
 	<body>
-		<h3>能不能中奖就靠你了皮卡丘⚡</h3>
-		<button>🔴点击获取能中奖的双色球🔵</button>
-		<p>
-      <span class="red"></span>
-      <span class="blue"></span>
-    </p>
+		<main class="lottery-page">
+			<section class="lottery-card" aria-labelledby="lottery-title">
+				<p class="brand">烙馍网随机小工具</p>
+				<h1 id="lottery-title">双色球随机选号</h1>
+				<p class="intro">给下一注一点随机灵感。</p>
+				<div class="result">
+					<p class="result-output" role="status" aria-live="polite">
+						<span class="red">— — — — — —</span>
+						<span class="blue">—</span>
+					</p>
+					<p class="result-hint">6 个红球，1 个蓝球</p>
+				</div>
+				<button type="button">随机生成一注</button>
+				<p class="note">号码仅供娱乐，请理性购彩。</p>
+			</section>
+		</main>
 	</body>
 </html>
 <script src="./index.js"></script>

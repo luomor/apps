@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/lottery-color-ball/static/css/main.24b384f2.css",
-    "main.js": "/lottery-color-ball/static/js/main.81f92b92.js",
+    "main.css": "/lottery-color-ball/static/css/main.bc30ec3b.css",
+    "main.js": "/lottery-color-ball/static/js/main.d5b0c47a.js",
     "index.html": "/lottery-color-ball/index.html",
-    "main.24b384f2.css.map": "/lottery-color-ball/static/css/main.24b384f2.css.map",
-    "main.81f92b92.js.map": "/lottery-color-ball/static/js/main.81f92b92.js.map"
+    "main.bc30ec3b.css.map": "/lottery-color-ball/static/css/main.bc30ec3b.css.map",
+    "main.d5b0c47a.js.map": "/lottery-color-ball/static/js/main.d5b0c47a.js.map"
   },
   "entrypoints": [
-    "static/css/main.24b384f2.css",
-    "static/js/main.81f92b92.js"
+    "static/css/main.bc30ec3b.css",
+    "static/js/main.d5b0c47a.js"
   ]
 }

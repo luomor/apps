@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN" data-luomor-theme="apps">
 <head>
+    <link rel="stylesheet" href="../assets/luomor-subpages.css">
+    <link rel="stylesheet" href="map-page.css">
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>烙馍网 - 百度地图</title>
@@ -117,13 +119,26 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
 		}
 	</style>
 </head>
-<body>
+<body class="map-body">
 	<div class="container" role="main">
-		<div class="row">
-			<label for="lnglat_read">仅查看</label>
-			<input type="text" class="form-control" name="lnglat_read" data-lat=0 data-lng=0 readonly placeholder="单击设置坐标点">
-			<label for="lnglat_rw">可编辑</label>
-			<input type="text" class="form-control" name="lnglat_rw" data-lat=0 data-lng=0 readonly placeholder="单击设置坐标点">
+		<header class="map-page-header luomor-card">
+			<h1>百度地图选点</h1>
+			<p>通过只读或可编辑输入框打开地图，查看和设置坐标点。</p>
+			<nav class="map-page-nav" aria-label="地图示例导航">
+				<a href="index.html" aria-current="page">选点示例</a>
+				<a href="picker.html">选点示例（备用）</a>
+				<a href="city-list.html">城市列表</a>
+			</nav>
+		</header>
+		<div class="row map-demo-card luomor-card">
+			<div class="map-field">
+				<label for="lnglat_read">仅查看</label>
+				<input id="lnglat_read" type="text" class="form-control" name="lnglat_read" data-lat=0 data-lng=0 readonly placeholder="单击设置坐标点">
+			</div>
+			<div class="map-field">
+				<label for="lnglat_rw">可编辑</label>
+				<input id="lnglat_rw" type="text" class="form-control" name="lnglat_rw" data-lat=0 data-lng=0 readonly placeholder="单击设置坐标点">
+			</div>
 		</div>
 
 		<div id="div-map-select" class="modal">

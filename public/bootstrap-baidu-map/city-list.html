@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN" data-luomor-theme="apps">
 <head>
+    <link rel="stylesheet" href="../assets/luomor-subpages.css">
+    <link rel="stylesheet" href="map-page.css">
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>烙馍网 - 百度地图城市列表</title>
@@ -94,11 +96,20 @@ window.__h82AlnkH6D91__("WyJwdWItNjA5NjczMTg0ODg3NzExMyIsW251bGwsbnVsbCxudWxsLCJ
         })();
     </script>
 </head>
-<body>
+<body class="map-body">
 	<div class="container" role="main">
-		<div class="row">
-			<div id="container"></div>
-			<div style="width:520px;height:340px;border:1px solid gray" id="map_container"></div>
+		<header class="map-page-header luomor-card">
+			<h1>百度地图城市列表</h1>
+			<p>选择省、市、区和商圈，在地图中查看对应区域。</p>
+			<nav class="map-page-nav" aria-label="地图示例导航">
+				<a href="index.html">选点示例</a>
+				<a href="picker.html">选点示例（备用）</a>
+				<a href="city-list.html" aria-current="page">城市列表</a>
+			</nav>
+		</header>
+		<div class="row map-demo-card city-map-layout luomor-card">
+			<div id="container" class="city-selects" aria-label="城市筛选"></div>
+			<div style="width:520px;height:340px;border:1px solid gray" id="map_container" class="city-map-frame"></div>
 		</div>
 	</div>
 

@@ -57,7 +57,7 @@
     ctx.fillStyle = 'rgb(255, 255, 255)'
     ctx.textBaseline = 'middle'
     ctx.fontWeight = 'bold'
-    ctx.font = textSize + 'px \'SimHei\', \'Avenir\', \'Helvetica Neue\', \'Arial\', \'sans-serif\''
+    ctx.font = textSize + 'px \'Noto Sans SC\', \'PingFang SC\', \'Microsoft YaHei\', \'sans-serif\''
     ctx.fillText(text, (CANVASWIDTH - ctx.measureText(text).width) * 0.5, CANVASHEIGHT * 0.5)
 
     let imgData = ctx.getImageData(0, 0, CANVASWIDTH, CANVASHEIGHT)
@@ -150,7 +150,7 @@
 
   function event () {
     document.addEventListener('click', function (e) {
-      if(e.target.id == "img_music") {
+      if(e.target.closest('#div_music')) {
         return;
       }
       textIndex++

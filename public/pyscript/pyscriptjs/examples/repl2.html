@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-luomor-theme="apps">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -9,6 +9,7 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="stylesheet" href="../build/pyscript.css" />
     <link rel="stylesheet" href="repl.css" />
+    <link rel="stylesheet" href="luomor-examples.css" />
 
     <script defer src="../build/pyscript.js"></script>
   </head>
@@ -21,7 +22,7 @@
   - ./antigravity.py
   </py-env>
 
-  <body>
+  <body class="luomor-demo">
       <h1 class="font-semibold text-2xl ml-5">Custom REPL</h1>
       <py-box widths="1/2;1/2">
         <py-repl id="my-repl" auto-generate="true" std-out="output" std-err="err-div"> </py-repl>
