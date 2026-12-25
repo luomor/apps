@@ -1,0 +1,132 @@
+/* Shared presentation for the math catalog and its fixed-coordinate canvases. */
+html[data-luomor-theme='apps'] body.math-body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  border-top: 4px solid var(--lm-primary);
+  color: var(--lm-ink);
+  background: var(--lm-canvas);
+  font-family: var(--lm-font);
+}
+
+.math-page {
+  box-sizing: border-box;
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 44px 0 56px;
+}
+
+.math-intro {
+  max-width: 680px;
+  margin-bottom: 30px;
+}
+
+.math-intro h1 {
+  margin: 0 0 12px;
+  color: var(--lm-ink);
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.math-intro p {
+  margin: 0;
+  color: var(--lm-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.math-catalog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.math-catalog-list a {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  min-height: 126px;
+  padding: 22px;
+  border: 1px solid var(--lm-border);
+  border-radius: 16px;
+  color: var(--lm-ink);
+  background: var(--lm-surface);
+  box-shadow: 0 8px 24px var(--lm-shadow);
+  text-decoration: none;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.math-catalog-list a:hover {
+  border-color: var(--lm-primary);
+  background: #edf7f4;
+}
+
+.math-catalog-list strong {
+  color: var(--lm-primary);
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.math-catalog-list span {
+  color: var(--lm-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.math-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.math-nav h1 {
+  margin: 0;
+  color: var(--lm-ink);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.math-back {
+  flex: none;
+}
+
+.math-canvas-card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px;
+  overflow: auto;
+  text-align: center;
+}
+
+.math-canvas-card canvas {
+  display: inline-block;
+  vertical-align: top;
+  background: #fff;
+}
+
+@media (max-width: 600px) {
+  .math-page {
+    width: min(100% - 24px, 960px);
+    padding: 28px 0 40px;
+  }
+
+  .math-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .math-canvas-card {
+    padding: 16px;
+    text-align: left;
+  }
+}

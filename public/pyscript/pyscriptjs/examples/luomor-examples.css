@@ -1,0 +1,132 @@
+/* Shared, opt-in presentation for the PyScript examples. Runtime demos keep their own layout. */
+@import url("../../../assets/luomor-subpages.css");
+
+html[data-luomor-theme="apps"] {
+  color-scheme: light;
+  background: var(--lm-canvas);
+}
+
+body.luomor-demo {
+  box-sizing: border-box;
+  width: min(100%, 1080px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 56px);
+  color: var(--lm-ink);
+  background: var(--lm-canvas);
+  font-family: var(--lm-font);
+  line-height: 1.65;
+}
+
+body.luomor-demo h1,
+body.luomor-demo h2,
+body.luomor-demo h3 {
+  color: var(--lm-ink);
+  line-height: 1.3;
+}
+
+body.luomor-demo h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -0.025em;
+}
+
+body.luomor-demo h2,
+body.luomor-demo h3 {
+  margin: 1.5rem 0 0.65rem;
+}
+
+body.luomor-demo p {
+  max-width: 75ch;
+  margin: 0.65rem 0;
+}
+
+body.luomor-demo a {
+  color: var(--lm-primary);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+body.luomor-demo a:hover {
+  color: var(--lm-primary-hover);
+  text-decoration-thickness: 2px;
+}
+
+body.luomor-demo code,
+body.luomor-demo pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+body.luomor-demo pre {
+  max-width: 100%;
+  padding: 16px;
+  overflow: auto;
+  border: 1px solid var(--lm-border);
+  border-radius: 10px;
+  background: var(--lm-surface);
+  line-height: 1.55;
+}
+
+body.luomor-demo img,
+body.luomor-demo video {
+  max-width: 100%;
+}
+
+body.luomor-index {
+  max-width: 960px;
+}
+
+body.luomor-index > br,
+body.luomor-index > hr {
+  display: none;
+}
+
+body.luomor-index > h1::after {
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 16px;
+  border-radius: 2px;
+  background: var(--lm-primary);
+  content: "";
+}
+
+body.luomor-index > h2.text-3xl {
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--lm-border);
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  letter-spacing: -0.015em;
+}
+
+body.luomor-index > h2.text-2xl {
+  margin: 1.35rem 0 0.25rem;
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+body.luomor-index > h2.text-2xl a {
+  font-weight: 650;
+}
+
+body.luomor-index > p {
+  margin: 0.25rem 0 0;
+  color: var(--lm-muted);
+}
+
+body.luomor-demo .demo-comparison {
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  body.luomor-demo {
+    padding: 24px 18px 40px;
+  }
+
+  body.luomor-index > h2.text-3xl {
+    margin-top: 2rem;
+  }
+}

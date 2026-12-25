@@ -1,0 +1,33 @@
+/* Additive dialog styling; full-screen click and share overlays stay in place. */
+html[data-luomor-theme='apps'] body,
+html[data-luomor-theme='apps'] .main dt,
+html[data-luomor-theme='apps'] .share,
+html[data-luomor-theme='apps'] .copyright {
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] *:focus-visible {
+  outline: 3px solid var(--lm-focus);
+  outline-offset: 3px;
+}
+
+html[data-luomor-theme='apps'] .prompt .cont {
+  box-sizing: border-box;
+  border: 1px solid var(--lm-border);
+  border-radius: 14px;
+  color: var(--lm-ink);
+  background: var(--lm-surface);
+  box-shadow: 0 18px 48px rgba(25, 54, 50, 0.2);
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] .prompt .btn {
+  border-radius: 8px;
+  background: var(--lm-primary);
+  font-family: var(--lm-font);
+  font-weight: 600;
+}
+
+html[data-luomor-theme='apps'] .prompt .btn:hover {
+  background: var(--lm-primary-hover);
+}

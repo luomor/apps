@@ -1,0 +1,43 @@
+/* Scene dimensions, CSS3DRenderer elements and fixed positions are unchanged. */
+html[data-luomor-theme='apps'] body {
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] #info {
+  box-sizing: border-box;
+  padding: 16px;
+  color: #d9f3ef;
+  font-family: var(--lm-font);
+  font-size: 15px;
+  letter-spacing: 0.12em;
+}
+
+html[data-luomor-theme='apps'] #menu {
+  z-index: 2;
+  box-sizing: border-box;
+  padding: 0 12px;
+}
+
+html[data-luomor-theme='apps'] #menu button {
+  min-width: 64px;
+  min-height: 38px;
+  margin: 4px;
+  padding: 7px 14px;
+  border: 1px solid rgba(94, 234, 212, 0.55);
+  border-radius: 10px;
+  color: #e5fffb;
+  background: rgba(15, 118, 110, 0.48);
+  font-family: var(--lm-font);
+  font-size: 14px;
+}
+
+html[data-luomor-theme='apps'] #menu button:hover {
+  color: #fff;
+  background: rgba(15, 118, 110, 0.88);
+}
+
+html[data-luomor-theme='apps'] .show_info {
+  border: 1px solid rgba(94, 234, 212, 0.36);
+  background-color: rgba(4, 30, 29, 0.9);
+  font-family: var(--lm-font);
+}

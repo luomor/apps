@@ -1,0 +1,44 @@
+/* Deployment-local holiday chrome override; scene and animation rules stay intact. */
+html[data-luomor-theme='apps'] body,
+html[data-luomor-theme='apps'] .loading-mask {
+  color: var(--lm-ink);
+  background-color: var(--lm-canvas);
+}
+
+html[data-luomor-theme='apps'] .loading {
+  background-color: var(--lm-primary);
+  box-shadow: 0 12px 28px var(--lm-shadow);
+}
+
+html[data-luomor-theme='apps'] .progress {
+  background-color: rgba(255, 255, 255, 0.28);
+}
+
+html[data-luomor-theme='apps'] .progres-bar {
+  background-color: #ccfbf1;
+}
+
+html[data-luomor-theme='apps'] .loading-text {
+  color: var(--lm-primary);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+html[data-luomor-theme='apps'] .playBgMusic {
+  border-radius: 8px;
+  color: #fff;
+  background: var(--lm-primary);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 20px var(--lm-shadow);
+}
+
+html[data-luomor-theme='apps'] .playBgMusic:hover {
+  color: #fff;
+  background: var(--lm-primary-hover);
+}
+
+html[data-luomor-theme='apps'] .playBgMusic:focus-visible {
+  outline: 3px solid var(--lm-focus);
+  outline-offset: 4px;
+}

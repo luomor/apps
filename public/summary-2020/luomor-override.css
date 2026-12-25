@@ -1,0 +1,37 @@
+/* Deployment-local visual override; preserve Swiper layout and transitions. */
+html[data-luomor-theme='apps'] body,
+html[data-luomor-theme='apps'] .view-router {
+  color: var(--lm-ink);
+  background-color: var(--lm-canvas);
+}
+
+html[data-luomor-theme='apps'] .swiper .swiper-slide {
+  box-sizing: border-box;
+  padding: 24px 8vw;
+  color: var(--lm-ink);
+  background-color: transparent;
+  font-family: var(--lm-font);
+  font-size: clamp(20px, 4vw, 30px);
+  font-weight: 650;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+
+html[data-luomor-theme='apps'] .swiper .swiper-slide-active {
+  color: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] .swiper-pagination-bullet {
+  background: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] .swiper-pagination-bullet-active {
+  background: var(--lm-primary);
+  opacity: 1;
+}
+
+html[data-luomor-theme='apps'] a:focus-visible,
+html[data-luomor-theme='apps'] button:focus-visible {
+  outline-color: var(--lm-focus);
+}

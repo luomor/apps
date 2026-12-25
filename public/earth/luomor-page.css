@@ -1,0 +1,37 @@
+/* The Three.js renderer still owns the full-window canvas and mouse behavior. */
+html[data-luomor-theme='apps'] body {
+  margin: 0;
+  overflow: hidden;
+  color: var(--lm-ink);
+  background: var(--lm-canvas);
+  font-family: var(--lm-font);
+}
+
+.earth-title {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  z-index: 1;
+  box-sizing: border-box;
+  max-width: calc(100% - 48px);
+  padding: 14px 18px;
+  border-left: 3px solid var(--lm-primary);
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 24px var(--lm-shadow);
+  pointer-events: none;
+}
+
+.earth-title h1 {
+  margin: 0;
+  color: var(--lm-primary);
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.earth-title p {
+  margin: 5px 0 0;
+  color: var(--lm-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}

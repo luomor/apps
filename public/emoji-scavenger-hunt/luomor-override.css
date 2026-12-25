@@ -1,0 +1,76 @@
+/* Deployment-local game chrome override; camera and ML layers are untouched. */
+html[data-luomor-theme='apps'] body {
+  color: var(--lm-ink);
+  background: var(--lm-canvas);
+}
+
+html[data-luomor-theme='apps'] .view__landing,
+html[data-luomor-theme='apps'] .view__loading,
+html[data-luomor-theme='apps'] .view__found-x-items,
+html[data-luomor-theme='apps'] .view__found-no-items,
+html[data-luomor-theme='apps'] .view__found-all-items,
+html[data-luomor-theme='apps'] .view__found-item,
+html[data-luomor-theme='apps'] .view__status-bar {
+  background-color: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] .view__about {
+  background-color: var(--lm-primary-hover);
+}
+
+html[data-luomor-theme='apps'] .view__quit {
+  background-color: var(--lm-ink);
+}
+
+html[data-luomor-theme='apps'] .btn {
+  min-height: 44px;
+  border-radius: 10px;
+  color: var(--lm-primary);
+  background: var(--lm-surface);
+  box-shadow: 0 8px 20px rgba(25, 54, 50, 0.18);
+}
+
+html[data-luomor-theme='apps'] .btn:hover {
+  color: var(--lm-primary-hover);
+  background: #f0fdfa;
+}
+
+html[data-luomor-theme='apps'] .btn:disabled {
+  color: var(--lm-muted);
+  background: var(--lm-border);
+}
+
+html[data-luomor-theme='apps'] .cancel-btn {
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  color: #fff;
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-luomor-theme='apps'] a,
+html[data-luomor-theme='apps'] .view__about a {
+  border-bottom-color: rgba(255, 255, 255, 0.72);
+  color: #fff;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+html[data-luomor-theme='apps'] a:hover,
+html[data-luomor-theme='apps'] .view__about a:hover {
+  border-bottom-color: var(--lm-accent);
+  color: var(--lm-accent);
+}
+
+html[data-luomor-theme='apps'] .view__info-bar__home-btn,
+html[data-luomor-theme='apps'] .view__info-bar__about-btn,
+html[data-luomor-theme='apps'] .view__info-bar__close-btn,
+html[data-luomor-theme='apps'] .view__camera__quit-btn {
+  border-radius: 8px;
+}
+
+html[data-luomor-theme='apps'] a:focus-visible,
+html[data-luomor-theme='apps'] button:focus-visible,
+html[data-luomor-theme='apps'] select:focus-visible {
+  outline: 3px solid var(--lm-focus);
+  outline-offset: 3px;
+}

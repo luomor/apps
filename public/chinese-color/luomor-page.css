@@ -1,0 +1,23 @@
+/* Additive typography and keyboard treatment; color geometry remains untouched. */
+html[data-luomor-theme='apps'] body {
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] #colors li a:focus-visible {
+  opacity: 1;
+  outline-color: var(--lm-focus);
+  outline-offset: 2px;
+}
+
+html[data-luomor-theme='apps'] #RGBcolor #RGBvalue input {
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] footer {
+  line-height: 1.7;
+}
+
+html[data-luomor-theme='apps'] footer a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

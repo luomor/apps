@@ -1,0 +1,86 @@
+/* Deployment-local visual override; original reproducible source is unavailable. */
+html[data-luomor-theme='apps'] #app {
+  color: var(--lm-ink);
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] .toolbar {
+  border-color: var(--lm-border);
+  background-color: var(--lm-surface);
+  box-shadow: 0 8px 20px var(--lm-shadow);
+}
+
+html[data-luomor-theme='apps'] .toolbar .command {
+  border-radius: 6px;
+  color: var(--lm-ink);
+}
+
+html[data-luomor-theme='apps'] .toolbar .command:hover:not(.disable) {
+  border-color: var(--lm-primary);
+  color: var(--lm-primary);
+  background: #f0fdfa;
+}
+
+html[data-luomor-theme='apps'] .toolbar .separator {
+  border-left-color: var(--lm-border);
+}
+
+html[data-luomor-theme='apps'] .itemPanel,
+html[data-luomor-theme='apps'] .detailPanel,
+html[data-luomor-theme='apps'] .panelBody .el-collapse .el-collapse-item__content {
+  border-color: var(--lm-border);
+  background: var(--lm-canvas);
+}
+
+html[data-luomor-theme='apps'] .detailPanel .panelTitle,
+html[data-luomor-theme='apps'] .panelBody .el-collapse .el-collapse-item__header {
+  border-color: var(--lm-border);
+  color: var(--lm-ink);
+  background: #e6efec;
+}
+
+html[data-luomor-theme='apps'] .itemPanel .el-collapse .el-collapse-item > div[role='tab'] > div,
+html[data-luomor-theme='apps'] .itemPanel .el-collapse .el-collapse-item:last-child > div[role='tab'] > div {
+  border-color: var(--lm-border);
+}
+
+html[data-luomor-theme='apps'] .itemPanel img:hover {
+  border-color: var(--lm-primary);
+  background: var(--lm-surface);
+}
+
+html[data-luomor-theme='apps'] .el-button--primary,
+html[data-luomor-theme='apps'] .el-button--primary:focus,
+html[data-luomor-theme='apps'] .el-button--primary:hover {
+  border-color: var(--lm-primary);
+  background-color: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] .el-button--primary:hover {
+  border-color: var(--lm-primary-hover);
+  background-color: var(--lm-primary-hover);
+}
+
+html[data-luomor-theme='apps'] .el-button:not(.el-button--primary):focus,
+html[data-luomor-theme='apps'] .el-button:not(.el-button--primary):hover {
+  border-color: #99c9c2;
+  color: var(--lm-primary);
+  background-color: #f0fdfa;
+}
+
+html[data-luomor-theme='apps'] .el-input__inner:focus,
+html[data-luomor-theme='apps'] .el-textarea__inner:focus,
+html[data-luomor-theme='apps'] .el-select .el-input.is-focus .el-input__inner {
+  border-color: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] a {
+  color: var(--lm-primary);
+}
+
+html[data-luomor-theme='apps'] a:focus-visible,
+html[data-luomor-theme='apps'] button:focus-visible,
+html[data-luomor-theme='apps'] input:focus-visible,
+html[data-luomor-theme='apps'] textarea:focus-visible {
+  outline-color: var(--lm-focus);
+}

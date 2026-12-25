@@ -1,0 +1,22 @@
+/* Keep the 1100 × 680 canvas and its pointer coordinates exactly as deployed. */
+html[data-luomor-theme='apps'] body {
+  color: var(--lm-ink);
+  background: #f3f7f6;
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] #code {
+  font-family: var(--lm-font);
+  line-height: 1.75;
+}
+
+html[data-luomor-theme='apps'] #code .say {
+  color: #115e59;
+}
+
+html[data-luomor-theme='apps'] #code h1 {
+  color: var(--lm-primary);
+  font-family: var(--lm-font);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}

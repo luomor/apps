@@ -1,0 +1,30 @@
+/* Preserve fullPage.js sections and controls; refine only their typography. */
+html[data-luomor-theme='apps'] body {
+  font-family: var(--lm-font);
+}
+
+html[data-luomor-theme='apps'] .section h1 {
+  box-sizing: border-box;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 28px;
+  color: var(--lm-ink);
+  font-family: var(--lm-font);
+  font-size: clamp(28px, 4.5vw, 58px);
+  font-weight: 650;
+  line-height: 1.55;
+}
+
+html[data-luomor-theme='apps'] #section0 h1 {
+  text-shadow: 0 2px 18px rgba(25, 54, 50, 0.35);
+}
+
+html[data-luomor-theme='apps'] #fp-nav ul li a span,
+html[data-luomor-theme='apps'] .fp-slidesNav ul li a span {
+  background: rgba(15, 118, 110, 0.58);
+}
+
+html[data-luomor-theme='apps'] #fp-nav ul li a.active span,
+html[data-luomor-theme='apps'] .fp-slidesNav ul li a.active span {
+  background: var(--lm-primary);
+}
